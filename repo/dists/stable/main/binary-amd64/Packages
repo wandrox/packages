@@ -1,0 +1,19 @@
+Package: wandrox-shell
+Version: 6.6.171-dev
+Architecture: amd64
+Filename: pool/main/wandrox-shell_6.6.171-dev_amd64.deb
+Size: 20363666
+SHA256: 528b3e10d9d6086efcce0d1ce07abcf8571a4af39f0decd09f5c07295b8ddeab
+Maintainer: WandroxOS <release@wandrox.local>
+Section: x11
+Priority: optional
+Installed-Size: 33936
+Depends: python3 (>= 3.10), python3-pyside6.qml | python3-pyside6.qtqml | python3-pyside6.qtcore, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, qml6-module-qtquick-window, apt, gpgv, fonts-noto-core, fonts-noto-color-emoji
+Recommends: policykit-1, xdg-utils, fonts-noto-arabic, cage
+Description: WandroxOS shell and store
+ The WandroxOS desktop shell (Qt Quick / PySide6) and its store as one
+ installable package on an existing Debian or Ubuntu system. It adds a
+ WandroxOS session to the login screen, next to the desktop already there.
+ .
+ The store reads the package index published from the WandroxOS apt repo and
+ installs any package by name through apt; there is no built-in app list.

@@ -1,0 +1,9 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
+<title>WandroxOS 6.6.171-dev</title>
+<h1>WandroxOS 6.6.171-dev</h1>
+<p>مستودع الحزم الموقّع. أمر التركيب:</p><pre>
+sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://wandrox.github.io/packages/repo/wandrox-archive-keyring.gpg | sudo tee /usr/share/keyrings/wandrox-archive-keyring.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/wandrox-archive-keyring.gpg] https://wandrox.github.io/packages/repo stable main" | sudo tee /etc/apt/sources.list.d/wandrox.list
+sudo apt update && sudo apt install wandrox-shell
+</pre><p>بصمة المفتاح: 41A3EE8A6A1F55ED0F06EB27422561A0B4FF4352</p></html>

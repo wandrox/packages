@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: WandroxOS
+Label: WandroxOS
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Date: Mon, 28 Dec 2026 19:04:39 UTC
+Acquire-By-Hash: no
+SHA256:
+ d8a8ccb5cd4d0c23b9c880a2b73f980a3e81f9456fd9926dcba06da174785f2d 1115 main/binary-amd64/Packages
+ c6e7a62829f5eeb22e8a43a284c397ce18f4e5a5be954a445565c32ceafe219d 620 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRBo+6Kah9V7Q8G6ydCJWGgtP9DUgUCazKyxwAKCRBCJWGgtP9D
+UqvTAQDMTD/rhE+8v84pcxuRKSH9+Q+krxPZCWXYF2O8dV3/vAEAiebmHCnUCC4F
+ceJBPkggNWDnY063Q6aY385Eq09/WQU=
+=TJYS
+-----END PGP SIGNATURE-----

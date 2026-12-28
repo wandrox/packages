@@ -1,0 +1,17 @@
+{
+ "origin": "WandroxOS",
+ "generated": 1798484679,
+ "packages": [
+  {
+   "name": "wandrox-shell",
+   "version": "6.6.171-dev",
+   "arch": "amd64",
+   "section": "x11",
+   "summary": "WandroxOS shell and store",
+   "size": 20363666,
+   "sha256": "528b3e10d9d6086efcce0d1ce07abcf8571a4af39f0decd09f5c07295b8ddeab",
+   "filename": "pool/main/wandrox-shell_6.6.171-dev_amd64.deb",
+   "homepage": ""
+  }
+ ]
+}
