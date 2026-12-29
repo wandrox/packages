@@ -1,0 +1,11 @@
+Origin: WandroxOS
+Label: WandroxOS beta Khattab
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: WandroxOS package repository
+Date: Tue, 29 Dec 2026 15:06:35 +0000
+SHA256:
+ 337d648af921e19db2e5b7f4430859ed942df2a9be1fd0a94e6b029ac416bd3d 2976 main/binary-amd64/Packages
+ d13b01b16ec34eca0647757c33a4d7ac048817f3a8231f590dcd8558f045bb51 1482 main/binary-amd64/Packages.gz

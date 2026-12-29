@@ -1,0 +1,54 @@
+Package: wandrox-shell
+Version: 1.0.0
+Architecture: amd64
+Maintainer: WandroxOS <release@wandrox.local>
+Installed-Size: 288236
+Depends: python3 (>= 3.10),
+ libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-xinerama0,
+ libxcb-xkb1, libxkbcommon-x11-0,
+ qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, qml6-module-qtquick-window, apt, gpgv, fonts-noto-core, fonts-noto-color-emoji, greetd, cage
+Recommends: python3-pyside6.qml | python3-pyside6.qtqml | python3-pyside6.qtcore,
+ policykit-1, xdg-utils, fonts-noto-arabic, lightdm-gtk-greeter,
+ policykit-1-gnome | lxpolkit, swaylock | xsecurelock | i3lock
+Filename: pool/main/w/wandrox-shell/wandrox-shell_1.0.0_amd64.deb
+Size: 80094354
+MD5sum: 1ddf21657bbe20d5311eb40d32c7a494
+SHA1: ce314a323878cb4a4ba65c2bc64da5d091029056
+SHA256: 56f59a7f03620040b646beacf6399408a1beccda1165ca60e215a0f31ec575cb
+Section: x11
+Priority: optional
+Description: WandroxOS system layer (shell, store, OS identity)
+ The WandroxOS desktop shell (Qt Quick / PySide6) and its store as one
+ installable package on an existing Debian or Ubuntu system. Installing it
+ turns that system into WandroxOS: the WandroxOS session becomes the default
+ one at the login screen, /etc/os-release carries the WandroxOS identity
+ (ID=wandrox, ID_LIKE=debian), the boot screen and the login screen are
+ branded, and the WandroxOS package repository is added as a package source.
+ .
+ Every change is recorded in /var/lib/wandrox/os-integration.json and is
+ reverted when the package is removed. The kernel is not touched.
+ .
+ The xcb libraries are required because Qt 6.5 and later refuse to load the
+ xcb platform plugin without libxcb-cursor0, which makes the greeter and the
+ shell fail to start on a bare X11 session.
+ .
+ Python bindings for Qt (python3-pyside6.*) are recommended, not required:
+ they exist in Debian trixie+ and Ubuntu 26.04+, not in Ubuntu 24.04. Where
+ they are missing the greeter cannot start, so postinst keeps the existing
+ display manager instead of switching.
+ .
+ The login screen is WandroxOS's own greeter on greetd: greetd owns the
+ authentication and the logind session, the greeter owns the pixels. The switch
+ only happens after a smoke test of the greeter passes; if it fails the existing
+ display manager keeps running untouched.
+ .
+ GNOME is replaced, not uninstalled by apt: postinst removes gnome-shell only
+ after a polkit authentication agent and a screen locker are both installed and
+ verified, and it puts gnome-shell back if the post-install checks fail. gdm3 is
+ never removed, so a fallback login manager stays on the system, and the GTK
+ libraries stay because GTK apps need them.
+ .
+ The store reads the package index published from the WandroxOS apt repo and
+ installs any package by name through apt; there is no built-in app list.
+

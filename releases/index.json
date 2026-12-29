@@ -1,0 +1,16 @@
+{
+  "product": "WandroxOS beta Khattab",
+  "channel": "beta",
+  "generated_at": "2026-12-28T00:00:00+00:00",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "channel": "beta",
+      "file": "WandroxOS-beta-Khattab-1.0.0.tar.gz",
+      "sha256": "cc8a7899bc8a197ffa02d1d93b8a67a99e036c5148a042630b46f08218b0b7bc",
+      "size": 76710694,
+      "released_at": "2026-12-28T00:00:00+00:00",
+      "notes_url": ""
+    }
+  ]
+}
